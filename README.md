@@ -7,7 +7,7 @@
   <a href="https://www.linkedin.com/in/adriandav/">
     <img src="https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
   </a>
-  <a href="https://davies.at" target="_blank">
+  <a href="https://www.davies.at" target="_blank">
     <img src="https://img.shields.io/badge/Personal_Site-0901DD?style=flat-square&logo=google-chrome&logoColor=white" alt="Personal Website"/>
   </a>
   <img src="https://komarev.com/ghpvc/?username=ADRLxd&style=flat-square&color=blue" alt=""/>
