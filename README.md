@@ -15,21 +15,6 @@
 
 ---
 
-## 🔗 Meshara: Inclusion by Connection
-
-I am the CEO & Full-Stack Architect behind **Meshara**, a mission-driven platform building decentralized, solar-powered mesh networks to connect the **2.6 billion people** currently excluded from the internet.
-
-We are solving the global digital divide by designing robust, low-cost connectivity—from the **firmware and ad-hoc protocols** to the **backend infrastructure and user-facing web applications**.
-
-- **Mission:** Bridging the digital divide with truly scalable, independent connectivity for NGOs, disaster relief, and underserved communities.
-- **Tech Stack Focus:** Building performant, resilient systems across the full stack: Embedded Firmware (C/C++), Signal Processing, MANET logic, and the full web service layer (Nest.JS, React.JS).
-- **Core Principle:** Technology should serve human rights, not just markets.
-
----
-
-- 🧑‍💻 **Full-Stack Focus:** Embedded Systems, Middleware, Nest.JS, MongoDB, and React.JS.
-- 🎓 **Background:** Law Student and Ex-SWE, blending technical expertise with a strong foundation in regulation and entrepreneurship.
-- 🤝 **Collaboration:** I'm interested in strategic partnerships on resilient infrastructure, digital inclusion, and social impact projects.
 
 - 📫 **Reach me at:** `adrian@davies.at`
 
